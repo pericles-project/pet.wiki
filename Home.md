@@ -8,9 +8,13 @@ The tool can be used in a **sheer curation** scenario, running in the system bac
    
 A general scenario for PET capture is described here:
 The overall objectives that we want to accomplish, each of which depends on the previous one, are:
-1. Use the PET tool to collect environment information when the DOs are used, based on specific profiles;
-2. Analyse the information collected to infer new relationships between DO;
-3. Assign values to the dependencies based on the purpose and significance (significance weights).
+
+1. Use the PET tool to collect environment information when the DOs are used, based on specific profiles
+
+2. Analyse the information collected to infer new relationships between digital objects
+
+3. Assign values to the dependencies based on the purpose and significance (significance weights)
+
 The current implementation of the PET tool covers the 1st objective, and starts to address the second. 
 ## PET features
 The following list outlines the main features of the PET tool:
