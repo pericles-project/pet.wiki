@@ -1,6 +1,14 @@
 # Architecture description
 
-TODO: add big architechture diagramm, and abstract diagramm
+## General architecture description
+
+TODO: the understandable version ;-)
+
+TODO: add abstract architecture diagramm
+
+## Detailed architecture description
+
+TODO: add big architechture diagramm
 
 TODO: remove references to other deliverable sections
 
