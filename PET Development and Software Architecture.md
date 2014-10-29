@@ -1,7 +1,3 @@
-overview: architecture, todo list
-
-TODO: how to install in eclipse (add?)
-
 # Architecture description
 This section describes the software architecture of the PERICLES Extraction Tool. Have a look at the general architecture description for an abstract overview. The detailed architecture description provides further information for software developers.
 
@@ -53,12 +49,19 @@ The last components displayed in this abstract architecture image are Environmen
 
 17. The weighted graphs described in chapter 6.3 could be implemented for suggesting information to be extracted based on the use cases.
 
+## Component interaction
 A typical flow for the user interaction and interaction between the tools components follows. The user executes the tool for the first time, without defining start commands. A screenshot of the PET tool with its modules can be seen in Figure 16. Consequently, the Extraction Controller Builder builds a default Extraction Controller, which initializes the other controllers and the user interfaces CLI and GUI. The user views a default Profile at the GUI, but creates an empty new Profile for own purposes.
+
 He adds files with the GUI to that Profile, which are parts of important Digital Objects. Internally, the following process is executed: The paths to the files that should be added are passed to the Profile Controller, where they are validated and added to a Part data structure. These Parts are added to the selected Profile and the interfaces are then updated.
+
 During the next step, the user adds Extraction Modules that fit the use case, using the corresponding GUI dialog. Internally, the following steps take place: for displaying the GUI dialog the GUI requests the list of available Extraction Modules. This is provided by the Module Controller, that looked at tool start for all Extraction Module classes and created a set of Generic Modules. After the user selects which modules to create, Extraction Module instances are created from the the Generic Modules and added to the selected Profile.
+
 Most of the Extraction Modules need a configuration, before they can be executed. The user browses the configurations of the added modules and adjusts them to fit for the scenario. The configuration is saved as Module Configuration class.
+
 Now all configurations are ready for the first extraction. The user decides to run a single snapshot extraction, to get an overview of the environment information. Therefore the Extractor executes all Extraction Modules of the Profile. The file-independent modules return more general information, which is stored in the Environment class of the Profile. Each file-dependent module is executed once for each Part of the Profile, because it returns different pieces of information, depending on the file that is represented by the Part. The extraction result is saved into the related Part class, and, after the extraction run, the Storage Controller is used for serializing and saving them to the currently configured Storage. Daemon modules are ignored at the snapshot extraction. After the extraction run, the GUI is updated and the user can browse the results.
+
 The user decides to start the continuous extraction mode for capturing information during a working session, during which the files that are added to the tool will be altered. He closes the GUI and starts working. The tool components act as follows: first the Extractor starts the daemon Extraction Modules of the Profile, which begin monitoring the computer system environment. Furthermore, the File Monitor is started and observes the Profiles files for alterations or deletions. The monitoring components create Events in case of a detected event that they want to report and pass them to the Event Controller, where they are handled and trigger update extractions. After the working session, the user closes the continuous extraction and browses the results.
+
 The user regards his created Profile as useful and wants a colleague to use the same. Therefore, he exports the Profile as Profile Template and sends the generated template files to his colleague, who can then import them to create the same Profile on his PET installation. Internally, all Extraction Modules of the Profile and their Module Configurations are serialized by the Configuration Saver (and with the aid of the Jackson API) to JSON objects and saved to files into a template directory. The Profile Controller at the other PET installation uses the Configuration Saver to deserialize the Extraction Modules and recreate the Profile. The Profiles files are not saved to Profile Templates, as they are probably not present on other environments, so another user has to add his/her own files before using the Profile.
 
 Finally the user shuts PET down, but expects to get the same configuration back at the next tool start. At shut down, the Extraction Controller initiates the shutdown of each tool component and saves all configurations. The Profile Controller starts saving each Profile; for this the Configuration Saver is used to save all Extraction Modules and all Parts into the Profiles output directory. Furthermore, the Extraction Controller uses the Configuration Saver to save more general tool options, as if the GUI is running, and if the continuous extraction mode is enabled. These will all be loaded at the next start.
