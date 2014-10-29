@@ -4,11 +4,11 @@
 
 TODO: the understandable version ;-)
 
-TODO: add abstract architecture diagramm
+![PERICLES Extraction Tool architecture abstract](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_abstract.png)
 
 ## Detailed architecture description
 
-TODO: add big architechture diagramm
+![PERICLES Extraction Tool architecture detailed](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_detailed.png)
 
 TODO: remove references to other deliverable sections
 
