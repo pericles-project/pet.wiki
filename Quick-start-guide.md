@@ -1,12 +1,16 @@
 # Quick start guide
 ## Requirements
 Java 7 or higher
+
 Standard installation:  https://www.java.com/it/download 
 
 ## Installation of the executable file
 Download the PET from:
+
 TODO: link
+
 and extract the ZIP archive. 
+
 No further installation needed.
 ## Installation from sources
 TODO
