@@ -45,11 +45,14 @@ Open the “Modules”-tab. It provides a list of Extraction Modules which defin
 ![PERICLES Extraction Tool extraction modules](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot6.png)
 
 ### Start a snapshot extraction
+
 Click the “Snapshot”-button at the bottom left of the tool. A single extraction run will be started.
+
 ### Browse the results
+
 You can browse the extracted environment information, If you open the “Environment information”-tab. The file-dependent information can be found at the “Monitored files”-tab.
 
-[TODO: insert image]
+![PERICLES Extraction Tool extraction results](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot3.png)
 
 # Understanding PET
 Now we will have a deeper look into the PET functionality and usage. The graphical user interface is completely optional. If you prefer to use the command line interface, the command “help” will print a list of all existing commands. 
