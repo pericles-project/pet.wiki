@@ -1,17 +1,17 @@
 # Quick start guide
-## Installation
-### Requirements
+## Requirements
 Java 7 or higher
 Standard installation:  https://www.java.com/it/download 
 
+## Installation of the executable file
 Download the PET TOOL from:
-https://drive.google.com/file/d/0B3LPJpLR6-TwR0pnTk1VZXBGaUE/edit?usp=sharing
-
+TODO: link
 and extract the ZIP archive. 
 No further installation needed.
+## Installation from sources
+TODO
 
-## Start the tool
-### Execution of the tool
+## Execution of the tool
 Windows: start the PET tool clicking on PET-extractor.jar
 Mac: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
 Commandline: 
