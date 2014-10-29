@@ -87,10 +87,10 @@ The “Show information in JSON”-button displays the same information as the i
 It highly depends on the actual use case, which of the displaying modes are the appropriate ones. 
 ## Startup parameters
 The following commands can either be specified in the configuration file .../PET_data/config/extractionPreferences in the format “option=value” with one option per line, or added as flags at tool start in the format “java -jar PET.jar --option1 --option2 …”.
-* ****help****: Prints out all possible start commands. The tool won’t be executed, if this command is entered.
-* ****phelp****: Prints out the description of this tool. The tool won’t be executed, if this command is entered.
-* ****version****: Prints the version of this tool. The tool won’t be executed, if this command is entered.
-* ****headless****: This option will disable the GUI and the system tray icon to start the tool without any graphics. The command line interface will be started.
-* ****storage****: This option defines the storage to be used for saving the extraction results. By default the results are saved to an elasticsearch database.
-* ****destination****: Defines the directory where the “PET_data” directory will be created.
-* ****once****: Starts a single extraction at start. This will prevent that the tool starts in the continuous extraction mode.
+* **help**: Prints out all possible start commands. The tool won’t be executed, if this command is entered.
+* **phelp**: Prints out the description of this tool. The tool won’t be executed, if this command is entered.
+* **version**: Prints the version of this tool. The tool won’t be executed, if this command is entered.
+* **headless**: This option will disable the GUI and the system tray icon to start the tool without any graphics. The command line interface will be started.
+* **storage**: This option defines the storage to be used for saving the extraction results. By default the results are saved to an elasticsearch database.
+* **destination**: Defines the directory where the “PET_data” directory will be created.
+* **once**: Starts a single extraction at start. This will prevent that the tool starts in the continuous extraction mode.
