@@ -17,9 +17,16 @@ TODO
 
 ## Execution of the tool
 Windows: start the PET tool clicking on PET-extractor.jar
+
 Mac: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
 Commandline: 
+
 java -jar PET-extractor.jar
+
+Linux: execute the option:
+
+java -jar PET-extractor.jar
+
 ## First steps
 ### Meet the graphical user interface
 At the first tool start PET will open its graphical user interface (GUI). (For executing PET without the GUI use the command line flag “--headless”) The GUI is organized in tabs, as displayed in the screenshot:
