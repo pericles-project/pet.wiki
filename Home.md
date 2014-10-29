@@ -6,7 +6,7 @@ PET implements various information extraction techniques as plug-in _Extraction 
 
 The tool can be used in a **sheer curation** scenario, running in the system background under the full control of - but without disrupting - the user. Furthermore a snapshot extraction mode exists for capturing the current state of the environment, which is mainly designed to extract information that doesn't change frequently, as e.g. system resource specifications.  
    
-A general scenario for PET capture is here described:
+A general scenario for PET capture is described here:
 The overall objectives that we want to accomplish, each of which depends on the previous one, are:
 1. Use the PET tool to collect environment information when the DOs are used, based on specific profiles;
 2. Analyse the information collected to infer new relationships between DO;
