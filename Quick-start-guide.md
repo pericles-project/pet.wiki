@@ -27,6 +27,8 @@ Commandline: java -jar PET-extractor.jar
 ### Meet the graphical user interface
 At the first tool start PET will open its graphical user interface (GUI). (For executing PET without the GUI use the command line flag “--headless”) The GUI is organized in tabs, as displayed in the screenshot:
 
+[TODO: insert image]
+
 1. The “Monitored files”-tab lists the files that should be investigated
 2. The “Modules”-tab is for configuring which information should be extracted
 3. The “Environment information”-tab shows extracted environment information
@@ -40,11 +42,14 @@ Open the “Monitored files”-tab and click the “Add Files”-button. A dialo
 ### Select an Extraction Module
 Open the “Modules”-tab. It provides a list of Extraction Modules which define what information to extract. The area to configure a module opens, if it is selected. Click the “Add new modules”-button to add further extraction modules to the tool.
 
+[TODO: insert image]
 
 ### Start a snapshot extraction
 Click the “Snapshot”-button at the bottom left of the tool. A single extraction run will be started.
 ### Browse the results
 You can browse the extracted environment information, If you open the “Environment information”-tab. The file-dependent information can be found at the “Monitored files”-tab.
+
+[TODO: insert image]
 
 # Understanding PET
 Now we will have a deeper look into the PET functionality and usage. The graphical user interface is completely optional. If you prefer to use the command line interface, the command “help” will print a list of all existing commands. 
