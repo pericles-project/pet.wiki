@@ -16,16 +16,12 @@ No further installation needed.
 TODO
 
 ## Execution of the tool
-Windows: start the PET tool clicking on PET-extractor.jar
+**Windows**: start the PET tool clicking on PET-extractor.jar
 
-Mac: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
-Commandline: 
+**Mac**: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
+Commandline: java -jar PET-extractor.jar
 
-java -jar PET-extractor.jar
-
-Linux: execute the option:
-
-java -jar PET-extractor.jar
+**Linux**: execute the option: java -jar PET-extractor.jar
 
 ## First steps
 ### Meet the graphical user interface
