@@ -54,7 +54,7 @@ The user executes the tool for the first time, without defining start commands. 
 
 ![PERICLES Extraction Tool configuration](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot2.png)
 
-He adds files with the GUI to that Profile, which are parts of important Digital Objects. Internally, the following process is executed: The paths to the files that should be added are passed to the Profile Controller, where they are validated and added to a Part data structure. These Parts are added to the selected Profile and the interfaces are then updated.
+He/she adds files with the GUI to that Profile, which are parts of important Digital Objects. Internally, the following process is executed: The paths to the files that should be added are passed to the Profile Controller, where they are validated and added to a Part data structure. These Parts are added to the selected Profile and the interfaces are then updated.
 
 During the next step, the user adds Extraction Modules that fit the use case, using the corresponding GUI dialog. Internally, the following steps take place: for displaying the GUI dialog the GUI requests the list of available Extraction Modules. This is provided by the Module Controller, that looked at tool start for all Extraction Module classes and created a set of Generic Modules. After the user selects which modules to create, Extraction Module instances are created from the the Generic Modules and added to the selected Profile.
 
