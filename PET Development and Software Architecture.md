@@ -19,8 +19,6 @@ The last components displayed in this abstract architecture image are Environmen
 
 ![PERICLES Extraction Tool architecture detailed](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_detailed.png)
 
-TODO: remove references to other deliverable sections
-
 1. The user can give some basic configuration commands as arguments at start. To use the same commands automatically for every tool start, it is possible to write these commands into a configuration file. The tool provides a command line interface (CLI) and a graphical user interface (GUI) for the interaction with the user; the use of the GUI is optional, as it is possible to execute the tool without the need of a graphical desktop. The user has full control over the extraction process and can decide which extraction modules to use, which files to consider and which (subsets of the) extracted information to keep.
 
 2. The Extraction Controller Builder is responsible for building the Extraction Controller, the “heart” of the application, based on the given user commands. It is designed following the builder design pattern and is only executed once for building a single instance at tool start.
@@ -49,18 +47,18 @@ TODO: remove references to other deliverable sections
 
 14. The Storage Controller allows generic access to the exchangeable Storage. It provides methods for saving and loading extracted information to and from the Storage.
 
-15. Storage: save and load metadata using a modular storage support. Currently implemented three storage interfaces: defaults to a simple flat filesystem storage with Json mapping,  one using elasticsearch [75] and a third using  mapdb [76].
+15. Storage: save and load metadata using a modular storage support. Currently implemented three storage interfaces: defaults to a simple flat filesystem storage with Json mapping, one using elasticsearch and a third using  mapdb.
 
 16. PET works together with an information encapsulation tool, also developed during the PERICLES project, to be able to encapsulate the extracted information together with its related files in a sheer curation scenario.
 
 17. The weighted graphs described in chapter 6.3 could be implemented for suggesting information to be extracted based on the use cases.
 
 # Ideas for further PET developments
-In this section we collect a list of issues and feature ideas for further PET developments, guided by close discussion with stakeholders. Although it will likely be impossible to implement all  of these in the course of PERICLES, we hope to come back to the list in later project and to inspire the open source community for contributions. Therefore we plan to maintain an updated list of ideas in PET repository website [A link will be added, once PET is published].
+In this section we collect a list of issues and feature ideas for further PET developments, guided by close discussion with stakeholders. Although it will likely be impossible to implement all  of these in the course of PERICLES, we hope to come back to the list in later project and to inspire the open source community for contributions. 
 * Address the creation context of Digital Objects by adding newly created Digital Objects based on environment events detected by the Environment Monitoring Daemons. We already tested the concept with the Directory Monitoring Daemon by adding the newly created files of an observed directory after getting a file creation event.
 * An option to trigger the execution of defined Extraction Modules repetitive in a configurable time interval, for example every 5 minutes, instead of only in case of an environment event.
 * Explore the possibility to support extraction using the PREMIS 3 vocabulary and LRM  dependency definitions.
-* Implementation of the investigated weighted graphs and integration into PET. The FreeMind [81]  open source tool (MIT license) could be used to visualize the weighted graph.
+* Implementation of the investigated weighted graphs and integration into PET. The FreeMind open source tool (MIT license) could be used to visualize the weighted graph.
 * Automated inference of dependencies from the monitored environment events.
 * Extraction Module configuration Templates could be developed similar to the Profile Templates to export and ship single configured modules.
 * GUI refactor: Help- and event-tab are Profile independent and should be shown outside the Profile area.
