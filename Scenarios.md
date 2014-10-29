@@ -1,5 +1,5 @@
-# SEI in the PERICLES case studies
-In the following sections we illustrate the concept of SEI with examples from the Digital Art and Space Science domains (the main areas of interest for the PERICLES stakeholders). Practical applications of these examples can be found in the experimental results section.
+# Significant Environment Information to be extracted in the PERICLES case studies
+This page illustrates the concept of Significant Environment Information with examples from the Digital Art and Space Science domains (the main areas of interest for the PERICLES stakeholders). Practical applications of these examples can be found in the experimental results section.
 
 ## Software Based Artworks    
 The following use case example illustrates the SEI investigation inspired by the Software Based Art scenario from the Tate gallery. In this example a Software Based Artwork (SBA) should be migrated to a new computer system for the purpose of an exhibition. The software component of the SBA causes a strong dependency on the computer system environment. A description of SBAs and an extensive study on their SPs can be found in (Laurenson, 2014) and (Falcão, 2010).
