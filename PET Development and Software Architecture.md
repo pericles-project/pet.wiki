@@ -1,11 +1,11 @@
 overview: architecture, todo list
 
+TODO: how to install in eclipse (add?)
 
 # Architecture description
+This section describes the software architecture of the PERICLES Extraction Tool. Have a look at the general architecture description for an abstract overview. The detailed architecture description provides further information for software developers.
 
 ## General architecture description
-
-TODO: the understandable version ;-)
 
 ![PERICLES Extraction Tool architecture abstract](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_abstract.png)
 
