@@ -50,7 +50,9 @@ The last components displayed in this abstract architecture image are Environmen
 17. The weighted graphs described in chapter 6.3 could be implemented for suggesting information to be extracted based on the use cases.
 
 ## Components interaction
-A typical flow for the user interaction and interaction between the tools components follows. The user executes the tool for the first time, without defining start commands. A screenshot of the PET tool with its modules can be seen in Figure 16. Consequently, the Extraction Controller Builder builds a default Extraction Controller, which initializes the other controllers and the user interfaces CLI and GUI. The user views a default Profile at the GUI, but creates an empty new Profile for own purposes.
+The user executes the tool for the first time, without defining start commands. A screenshot of the PET tool with its modules can be seen in the figure below. Consequently, the Extraction Controller Builder builds a default Extraction Controller, which initializes the other controllers and the user interfaces CLI and GUI. The user views a default Profile at the GUI, but creates an empty new Profile for own purposes.
+
+![PERICLES Extraction Tool configuration](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot2.png)
 
 He adds files with the GUI to that Profile, which are parts of important Digital Objects. Internally, the following process is executed: The paths to the files that should be added are passed to the Profile Controller, where they are validated and added to a Part data structure. These Parts are added to the selected Profile and the interfaces are then updated.
 
