@@ -84,11 +84,11 @@ The Extraction Modules including the daemons can be configured in the “Modules
 *“recordEvents” TODO: Is it to write occurring events also to a file?
 * “supportedSystems” lists the operating systems on that the module will run. “SYSTEM_INDEPENDENT” is the default option. If you configure a module in a way that it can only be executed on a specific operating system, change this variable to one or more of these: "OS_X", "SOLARIS", "BSD", "LINUX", and / or "WINDOWS".
 * “fileFilter” lets you restrict the file types on that a file-dependent module is executed, or that a daemon module is looking for. It can also be important for some file-independent modules that operate on system files. The five options are described in the following
-1. “fileExtensionFilter”: Define a regex to filter the file extensions. Therefore use the java regex syntax
-2. “inclusiveMimeType”: Consider only files of a specific mime type. For example “application/pdf”
-3. “inclusiveMediaType”: Consider only files of the specific media type. For example “text”
-4. “exclusiveMediaType”: Consider files of all media types, except that ones that are added here.
-5. “exclusiveMimeType”: Consider files of all mime types, except that ones that are added here.
+  * “fileExtensionFilter”: Define a regex to filter the file extensions. Therefore use the java regex syntax
+  * “inclusiveMimeType”: Consider only files of a specific mime type. For example “application/pdf”
+  * “inclusiveMediaType”: Consider only files of the specific media type. For example “text”
+  * “exclusiveMediaType”: Consider files of all media types, except that ones that are added here.
+  * “exclusiveMimeType”: Consider files of all mime types, except that ones that are added here.
 * “eventAddToProfile” TODO: is this the option to write events to a file?
 
 These are the default options. All further options are customized implementations that can vary depending on the regarded module. The descriptions of the modules should also help with the configuration.
