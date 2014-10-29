@@ -3,6 +3,7 @@
 PET is build using Apache MAVEN, that will handle all the necessary dependencies for its execution. 
 In order to build PET, first install maven. There are various option, the most general being described here: 
 [How to get maven running](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+
 Once MAVEN is installed:
 
 1 - go to the "external_tool/OfficeDDT" folder
