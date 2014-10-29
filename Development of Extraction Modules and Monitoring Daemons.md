@@ -1,7 +1,6 @@
-TODO
+# Development of Extraction Modules
+We created a template class for the development of Extraction Modules and Monitoring Daemons.
 
-Extraction Module development documentation - use and update the template class
+TODO: add link to the class.
 
-
-
-List of further todos from the deliverable
+TODO: maybe update the class, maybe more detailed description
