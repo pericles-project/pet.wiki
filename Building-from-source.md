@@ -7,7 +7,8 @@ In order to build PET, first install maven. There are various option, the most g
 Once MAVEN is installed:
 
 1 - go to the "external_tool/OfficeDDT" folder
-_Office DDT is an external dependency for a PET module, and must be installed separately as it's not available on official repositories; there is also some issue with missing files on some tests, hence the option_
+
+(_Office DDT is an external dependency for a PET module, and must be installed separately as it's not available on official repositories; there is also some issue with missing files on some tests, hence the option_)
 
 2 - run mvn install -DskipTests
 
