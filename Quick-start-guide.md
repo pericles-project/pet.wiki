@@ -42,7 +42,7 @@ Open the “Monitored files”-tab and click the “Add Files”-button. A dialo
 ### Select an Extraction Module
 Open the “Modules”-tab. It provides a list of Extraction Modules which define what information to extract. The area to configure a module opens, if it is selected. Click the “Add new modules”-button to add further extraction modules to the tool.
 
-[TODO: insert image]
+![PERICLES Extraction Tool extraction modules](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot6.png)
 
 ### Start a snapshot extraction
 Click the “Snapshot”-button at the bottom left of the tool. A single extraction run will be started.
