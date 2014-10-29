@@ -2,6 +2,8 @@ TODO: links to the other wiki pages
 
 TODO: link to the blog post and the deliverable. "other material"
 
+TODO: add links and logos, Pericles and universities
+
 # The PERICLES Extraction Tool
 The PET tool is a tool we created in the **PERICLES EU project** [http://www.pericles-project.eu/](http://www.pericles-project.eu/) to capture **Significant Environment Information** from live environments, to support better object use and reuse, in the scope of long term preservation of data. The tool is developed by Fabio Corubolo (ULIV) and Anna Eggers (UGOE) and it’s an entirely new development for the PERICLES project. 
 
