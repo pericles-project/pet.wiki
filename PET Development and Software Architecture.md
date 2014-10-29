@@ -9,6 +9,12 @@ TODO: the understandable version ;-)
 
 ![PERICLES Extraction Tool architecture abstract](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_abstract.png)
 
+Extraction Modules define how information can be extracted from the system environment, including customized algorithms and system calls for different operating systems and the usage of external tools and libraries. They can be configured to fit for customized needs. The Extractor of the tool executes the Extraction Modules during an information extraction run and they return the extracted information.
+
+PET manages lists of Digital Object-Parts, which are the representation of an important file in the tool structure. They are organized in Profiles by the user or by templates that support specific purposes. Profiles also keep a set of configured Extraction Modules which extract the SEI for the Profile related to the Digital Object-Parts.
+
+The last components displayed in this abstract architecture image are Environment Monitor Daemons, which observe the computer system environment for designated events and trigger the extraction of other Extraction Modules or other event handling processes in case of the occurrence of these events. It follows a more detailed schema of the PET architecture.
+
 ## Detailed architecture description
 
 ![PERICLES Extraction Tool architecture detailed](https://github.com/pericles-project/pet/blob/master/wiki-images/architecture_detailed.png)
