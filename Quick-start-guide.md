@@ -54,6 +54,7 @@ PET provides two extraction modes
 1. **Snapshot extraction**: This mode executes the Extraction Modules once to capture a snapshot of the current environment information. The environment monitoring daemons won’t be started in this mode. It can be invoked by clicking the “Snapshot”-button at the bottom of the GUI, or by typing the command “extract” into the CLI.
 
 2. **Continuous extraction**: This mode can be used in a sheer curation scenario. It starts the environment monitoring daemons and extracts continuously information from the environment based on occurring events. It can be started and stopped by clicking the “Start/Stop monitor”-button at the bottom of the GUI. The CLI command “status” displays if the continuous extraction mode is enabled. It can also be enabled or disabled with the CLI commands “start” and “stop”.
+
 ## File dependent information and file independent information
 Environment information to be extracted can either be file dependent, so it is different for each observed file, or file independent, and therewith the same information for all files in the environment. Extracted file independent information can be browsed in the “Environment Information”-tab, whereas file dependent information is accessible at the “Monitored Files”-tab by selecting one of the files.
 ## Extraction modules and environment monitoring daemons
