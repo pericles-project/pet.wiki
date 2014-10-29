@@ -104,6 +104,7 @@ The “Show information in JSON”-button displays the same information as the i
 
 It highly depends on the actual use case, which of the displaying modes are the appropriate ones. 
 ## Startup parameters
+
 The following commands can either be specified in the configuration file .../PET_data/config/extractionPreferences in the format “option=value” with one option per line, or added as flags at tool start in the format “java -jar PET.jar --option1 --option2 …”.
 * **help**: Prints out all possible start commands. The tool won’t be executed, if this command is entered.
 * **phelp**: Prints out the description of this tool. The tool won’t be executed, if this command is entered.
