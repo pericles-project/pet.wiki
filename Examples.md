@@ -43,41 +43,39 @@ Since also the location of the result variable at the original script was extrac
 
 ## Example 3: Software Based Artwork system information and dependencies
 
-This experiment is about collecting dependencies from a Software Based Artwork, as described on the scenario page. The PET tool is executed on the SBA and will extract a series of information useful for the understanding and future use of the SBA. For the SBA scenario, PET is especially useful in capturing a snapshot of the system specification and graphical configurations. Furthermore, the system resource usage can be monitored and extracted in the sheer curation mode to be used for a comparison of behavior patterns between different SBA installations. However, PET has its limits for this scenario, as it won't provide analyzing mechanisms for such patterns. Also, information that lies outside of the computer system environment of the SBA is not reachable for the PET, such as the actual SBA installation details that are manually captured (for example model of display, how it is installed, ...).
-8.2.1 System information snapshot
-Various information pertinent to the scenario of emulating an environment of an SBA, as described in section 4.5.1 can be extracted by the PET with a snapshot extraction. This mainly includes information that doesn't change continuously, such as the system’s hardware specification or installed graphic drivers.
-Table 3 shows an extract of the result of a snapshot extraction executed by the PET. The significant information includes system hardware specifications, CPU, system graphic settings (e.g. installed fonts and display information), and information about the operating system and the development toolkit used to program the SBA's software.
+This experiment is about collecting dependencies for a Software Based Artwork, as described on the scenario page. The PET tool is executed on the files of the Software Based Artwork and will extract a series of information useful for the understanding and future use of the artwork. For the Software Based Art scenario, PET is especially useful in capturing a snapshot of the system specification and graphical configurations. Furthermore, the system resource usage can be monitored and extracted in the sheer curation mode to be used for a comparison of behavior patterns between different artwork installations. However, PET has its limits for this scenario, as it won't provide analyzing mechanisms for such patterns. Also, information that lies outside of the computer system environment of the artwork is not reachable for the PET, such as the actual artwork installation details that are manually captured (for example model of display, how it is installed, ...).
 
-Extraction Module: CPU specification snapshot
+### System information snapshot
 
+Various information pertinent to the scenario of emulating an environment of a Software Based Artwork can be extracted by the PET with a snapshot extraction. This mainly includes information that doesn't change continuously, such as the system’s hardware specification or installed graphic drivers.
 
-model
-Intel Core(TM)i5-3470CPU@ 3.20GHz    
-totalCores
-4
-Extraction Module: Graphic System properties snapshot
+It follows an extract of the result of a snapshot extraction executed by the PET. The significant information includes system hardware specifications, CPU, system graphic settings (e.g. installed fonts and display information), and information about the operating system and the development toolkit used to program the artworks software.
 
+Extraction Module: **CPU specification snapshot**
 
-font_family_names
-“Bitstream”, “Charter", "Cantarell", ...
-displayInformation
-isDefaultDisplay=true, refreshRate=60 ..
-Extraction Module: Operating System properties
+model: _Intel Core(TM)i5-3470CPU@ 3.20GHz    _
 
+totalCores: _4_
 
-user_language
-En
-os_name
-Linux
-Extraction Module: Java installation information
+Extraction Module: **Graphic System properties snapshot**
 
+font_family_names: _“Bitstream”, “Charter", "Cantarell", ..._
 
-java_home
-/opt/java/jre
-java_vendor
-Oracle Corporation
-java_version
-1.7.0_15
+displayInformation: _isDefaultDisplay=true, refreshRate=60 .._
+
+Extraction Module: **Operating System properties**
+
+user_language: _En_
+
+os_name: _Linux_
+
+Extraction Module: **Java installation information**
+
+java_home: _/opt/java/jre_
+
+java_vendor: _Oracle Corporation_
+
+java_version: _1.7.0_15_
 
 Table 3: Extract of results for the SBA example showing SEI captured in a snapshot extraction
 
