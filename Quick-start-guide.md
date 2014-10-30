@@ -1,11 +1,8 @@
-# Quick start guide
 ## Requirements
-Java 7 or higher
-
-Standard installation:  https://www.java.com/it/download 
+Java 7 or higher, available at http://www.java.com/download 
 
 ## Installation of the executable file
-Download the PET tool (green button) from:
+Download the latest PET tool release (green button) from:
 
 https://github.com/pericles-project/pet/releases/latest
 
@@ -15,13 +12,15 @@ No further installation needed.
 
 ## Execution of the tool
 
-**Windows**: start the PET tool clicking on PET-extractor.jar
+**Windows**: 
+
+start the PET tool double-clicking on PET-extractor.jar
 
 **Mac**: 
 
-  GUI: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
+  Using the GUI: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
 
-  Commandline: java -jar PET-extractor.jar
+  Using commandline: java -jar PET-extractor.jar
 
 **Linux**: 
 
