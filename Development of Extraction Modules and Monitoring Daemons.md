@@ -8,5 +8,3 @@ We created a template class for module developers to simplify the development. I
 [Building instructions](https://github.com/pericles-project/pet/wiki/Building-from-source)
 
 [Working with Eclipse](https://github.com/pericles-project/pet/wiki/Eclipse-installation)
-
-TODO: maybe update the class, maybe more detailed description
