@@ -3,6 +3,8 @@ PET is a generic tool, that only provides a basic set of Extraction Modules. It 
 
 We created a template class for module developers to simplify the development. It is also often helpful to browse the sources of existing modules. PET uses Java Reflections to detect new Extraction Modules, so it is not necessary to modify any existing code.
 
+To develop an own Extraction Module or Monitoring Daemon, copy the template class, and follow its instructions: 
+
 [Template module class](https://github.com/pericles-project/pet/blob/master/src/main/java/modules/ModuleDeveloperTemplate.java)
 
 [Building instructions](https://github.com/pericles-project/pet/wiki/Building-from-source)
