@@ -32,9 +32,13 @@ The connection between the documentation track and the ‘handover sheet’ trac
 The following experiment illustrates how SEI extraction can be useful for examining scientific calculations. This experiment uses an extraction module that extracts whole lines from files. It is configured to monitor an output directory of the open source tool GNU Octave [84] and to extract calculation results with the aid of a regular expression. The extraction module is originally intended for the extraction of particular log messages from a log directory.
 The scientist uses PET to track the resulting development of an Octave-script execution over time and in relation to the script lines that are relevant for the result. This enables the possibility to understand the resulting changes in relation to script formula changes. First, the user configures the module by specifying the output directory and the regular expression to search the result line, which is, similar to the name of the result variable, just “B” at this example. Then the sheer curation mode of PET is started, to monitor the directory, which triggers an initial extraction. At the time of this first extraction the script wasn’t executed. We used the script in Figure 19 for this experiment:
 
+![octave script for PET example](https://github.com/pericles-project/pet/blob/master/wiki-images/script.jpg)
+
 Figure 19: Octave script used for the example
 
 Then the scientist starts his normal octave workflow and executes the script. The PET detects the file changes in the configured output directory and triggers a new extraction of the selected module. The following screenshot shown in Figure 20 displays the results of the first and second extraction:
+
+![extraction results of octave script example](https://github.com/pericles-project/pet/blob/master/wiki-images/scriptResult.jpg)
 
 Figure 20: Screenshot of the PET showing a calculation result extraction
 
