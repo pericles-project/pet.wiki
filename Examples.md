@@ -21,10 +21,14 @@ In order to support this scenario, we set up a PET profile that tracks the use o
 At the same time, it is possible to observe the ‘handover sheet’ and track the reporting of an anomaly start and end times (as shown in Figure 17 where a new issue is written in the document). 
 
 
+![handover sheet diff](https://github.com/pericles-project/pet/blob/master/wiki-images/changes.jpg)
+
 Figure 17: Screenshot showing changes in the 'handover sheet' tracked by the PET tool, used to determine anomaly time     
 
 The connection between the documentation track and the ‘handover sheet’ tracking can allow us to infer the ‘anomaly solving time span’ (indicated in red in Figure 18) and assume there is a dependency between the solution to the anomaly and the documentation that was used between the start and end of the anomaly.
 
+
+![anomaly detection event timeline](https://github.com/pericles-project/pet/blob/master/wiki-images/anomaly.png)
 
 Figure 18: trace of document use (based on open and close times) collected from process monitoring (blue) with anomaly solving time (red) collected using file change monitoring.
 
