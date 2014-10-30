@@ -77,13 +77,15 @@ java_vendor: _Oracle Corporation_
 
 java_version: _1.7.0_15_
 
-In addition to this, information that changes constantly has to be captured continuously in PET’s sheer curation mode. For the SBA scenario this is mainly the use of system resources. A measurement of resource usage values over a long period of time can be analysed to identify behaviour patterns, which can be used to validate the correct behaviour of a new software installation. Other examples of measurements are those of CPU usages, executed by PET's “CPU usage monitoring”-module, whereby the changes over time can be traced.
-Another example of such runtime information that can be collected and be useful for assessing the dependencies of a SBA is the file-system and network usage information (all the files and network connections used during the execution of the SBA) that can be collected by the PET tool with a specific extraction profile.
-The extraction results enable the configuration and emulation of a new environment for a SBA, as described in the example in section 4.6.1.
+In addition to this, information that changes constantly has to be captured continuously in PET’s sheer curation mode. For the Software Based Artworks scenario this is mainly the use of system resources. A measurement of resource usage values over a long period of time can be analysed to identify behaviour patterns, which can be used to validate the correct behaviour of a new software installation. Other examples of measurements are those of CPU usages, executed by PET's “CPU usage monitoring”-module, whereby the changes over time can be traced.
+
+Another example of such runtime information that can be collected and be useful for assessing the dependencies of a SBA is the file-system and network usage information (all the files and network connections used during the execution of the Software Based Artwork) that can be collected by the PET tool with a specific extraction profile.
+
+The extraction results enable the configuration and emulation of a new environment for a Software Based Artwork, as described on the scenario page.
 
 ## Example 4: Extraction of font dependencies     
 
-The PDF format gives the ability to embed the font types used in a document, to guarantee faithful reproduction of the document even when the DO is moved to an environment that does not include them. However, it is still possible to create PDF documents without including the necessary fonts (for example, it can be a user choice or a the font can be blacklisted in the PDF creating application). To recognize such external font dependencies, that are particularly relevant in the case of a PDF file used in a SBA, the module will analyse PDF files and extract a list of used but not embedded fonts. This list determines dependencies between the DO and the listed fonts, relevant for accurate rendering
+The PDF format gives the ability to embed the font types used in a document, to guarantee faithful reproduction of the document even when the digital object is moved to an environment that does not include them. However, it is still possible to create PDF documents without including the necessary fonts (for example, it can be a user choice or a the font can be blacklisted in the PDF creating application). To recognize such external font dependencies, that are particularly relevant in the case of a PDF file used in a Software Based Artwork, the module will analyse PDF files and extract a list of used but not embedded fonts. This list determines dependencies between the digital object and the listed fonts, relevant for accurate rendering
 
 ## Experiments on the _Brutalism_ Software Based Artwork
 
