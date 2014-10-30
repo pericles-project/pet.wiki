@@ -9,15 +9,15 @@ In order to build PET, first install maven. There are various option, the most g
 
 Once MAVEN is installed:
 
-1 - go to the "external_tool/OfficeDDT" folder
+1. go to the "external_tool/OfficeDDT" folder
 
 (_Office DDT is an external dependency for a PET module, and must be installed separately as it's not available on official repositories; there is also some issue with missing files on some tests, hence the option_)
 
-2 - run mvn install -DskipTests
+2. run mvn install -DskipTests
 
-3 - go back to the PET folder
+3. go back to the PET folder
 
-4 - run mvn package -DskipTests
+4. run mvn package -DskipTests
 
-5 - a distribution version of PET will be built and can be found in the target folder 'target': "PET-extractor-1.0-SNAPSHOT.zip"
+5. a distribution version of PET will be built and can be found in the target folder 'target': "PET-extractor-1.0-SNAPSHOT.zip"
 
