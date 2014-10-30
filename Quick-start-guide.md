@@ -20,11 +20,12 @@ No further installation needed.
 **Mac**: 
 
   GUI: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
+
   Commandline: java -jar PET-extractor.jar
 
 **Linux**: 
 
-execute the option: java -jar PET-extractor.jar
+use the command: java -jar PET-extractor.jar
 
 ## First steps
 ### Meet the graphical user interface
