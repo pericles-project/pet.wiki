@@ -77,8 +77,6 @@ java_vendor: _Oracle Corporation_
 
 java_version: _1.7.0_15_
 
-Table 3: Extract of results for the SBA example showing SEI captured in a snapshot extraction
-
 In addition to this, information that changes constantly has to be captured continuously in PET’s sheer curation mode. For the SBA scenario this is mainly the use of system resources. A measurement of resource usage values over a long period of time can be analysed to identify behaviour patterns, which can be used to validate the correct behaviour of a new software installation. Other examples of measurements are those of CPU usages, executed by PET's “CPU usage monitoring”-module, whereby the changes over time can be traced.
 Another example of such runtime information that can be collected and be useful for assessing the dependencies of a SBA is the file-system and network usage information (all the files and network connections used during the execution of the SBA) that can be collected by the PET tool with a specific extraction profile.
 The extraction results enable the configuration and emulation of a new environment for a SBA, as described in the example in section 4.6.1.
