@@ -10,11 +10,13 @@ In all the PET experiments, some common background steps are assumed:
 
 3. The environment information, digital object events and changes are stored for future use and analysis.
 
-## Space science - PET on operations: anomaly dependency information
+## Example 1: PET used for space science operations to extract anomaly dependency information
 
-As described in the third example of paragraph 4.5.2, operators dealing with anomalies usually find their solution searching through a multitude of documents. This can include, for example, solutions from previous anomalies, telemetry, console logs, meeting notes, emails, etc. Such data, although present in the storage, requires experience and its selection is a task that requires specific knowledge that is usually passed from operator to operator. For this reason we are addressing the collection of such dependencies between anomalies and mission documentation, in order to preserve useful information that is otherwise not captured, by using some of the techniques we envisaged in section 7.7. 
+As described on the [scenario page](https://github.com/pericles-project/pet/wiki/Scenarios), operators dealing with anomalies usually find their solution searching through a multitude of documents. This can include, for example, solutions from previous anomalies, telemetry, console logs, meeting notes, emails, etc. Such data, although present in the storage, requires experience and its selection is a task that requires specific knowledge that is usually passed from operator to operator. For this reason we are addressing the collection of such dependencies between anomalies and mission documentation, in order to preserve useful information that is otherwise not captured. 
+
 In more detail, when an anomaly occurs, the issue is recorded on the 'handover sheet'. Different procedures are executed to solve the issue, and very frequently the operators need to access the relevant documentation.
 We have set up a simplified experiment to demonstrate what types of significant environment information can be collected in this scenario.
+
 In order to support this scenario, we set up a PET profile that tracks the use of relevant software on specific files, using the PET software monitor; this enables us to have a trace of the documents that have been used at a given moment in time, as illustrated in Figure 18.
 At the same time, it is possible to observe the ‘handover sheet’ and track the reporting of an anomaly start and end times (as shown in Figure 17 where a new issue is written in the document). 
 
