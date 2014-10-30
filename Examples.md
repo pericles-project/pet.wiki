@@ -1,11 +1,14 @@
 # PET examples
 
-We describe here the experiments we have set up to validate the functionality and important aspects of the frameworks. 
-These cover the PET tool, as described in sections 8.1.1, 8.1.2 and 8.2, and the SOM anomaly detection described in Chapter 6, in section 8.1.3 and 8.3.
+We describe here the experiments we have set up to validate the functionality and important aspects of the PERICLES Extraction Tool.
+
 In all the PET experiments, some common background steps are assumed:
-The PET tool is installed, configured and started on the machine where the DOs are used.
-The user interacts with the system while PET collects EI in the background.
-The environment information, DO events and changes are stored for future use and analysis.
+
+1. The PET tool is installed, configured and started on the machine where the digital objects are used.
+
+2. The user interacts with the system while PET collects environment information in the background.
+
+3. The environment information, digital object events and changes are stored for future use and analysis.
 
 ## Space science - PET on operations: anomaly dependency information
 
