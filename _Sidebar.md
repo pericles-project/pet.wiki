@@ -2,4 +2,4 @@
 
 [University of Liverpool] (http://www.liv.ac.uk/)
 
-[Göttingen State and University Library] (http://www.sub.uni-goettingen.de/)
+[SUB Göttingen] (http://www.sub.uni-goettingen.de/)
