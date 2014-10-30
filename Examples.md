@@ -85,11 +85,11 @@ In addition to this, information that changes constantly has to be captured cont
 Another example of such runtime information that can be collected and be useful for assessing the dependencies of a SBA is the file-system and network usage information (all the files and network connections used during the execution of the SBA) that can be collected by the PET tool with a specific extraction profile.
 The extraction results enable the configuration and emulation of a new environment for a SBA, as described in the example in section 4.6.1.
 
-## Extracting font dependencies     
+## Example 4: Extraction of font dependencies     
 
 The PDF format gives the ability to embed the font types used in a document, to guarantee faithful reproduction of the document even when the DO is moved to an environment that does not include them. However, it is still possible to create PDF documents without including the necessary fonts (for example, it can be a user choice or a the font can be blacklisted in the PDF creating application). To recognize such external font dependencies, that are particularly relevant in the case of a PDF file used in a SBA, the module will analyse PDF files and extract a list of used but not embedded fonts. This list determines dependencies between the DO and the listed fonts, relevant for accurate rendering
 
-## Experiments on SBA: Brutalism
+## Experiments on the _Brutalism_ Software Based Artwork
 
 The following experiment was run on a real software based artwork, Jose Carlos Martinat’s  “Brutalismo, Ambiente de Stereo Realidad,” from 2007. 
 In [18] the artwork is described as “a sculpture with a software element which searches the internet for phrases incorporating the word “Brutalismo”. The sentences found are then printed out by industrial printers similar to cash machine printers. The printers then cut the till roll so that scraps of paper gather on the floor around the sculpture. “
