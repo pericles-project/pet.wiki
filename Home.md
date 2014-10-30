@@ -38,9 +38,15 @@ The following list outlines the main features of the PET tool:
 
 # Implemented Extraction Modules TODO
 
-7.8 Modules for environment extraction               
-This section describes the different techniques we are using to extract environment information. The types of extraction module implementations can generally be divided into three groups: (a) implementations by the use of the programming-language provided Java SE-libraries, (b) implementations by calling operating system APIs, and (c) implementations by integrating external programs or libraries.
-The sigar library [78] is useful for capturing a lot of environment information independent from the operating system, for example system specifications and system resource usage. Based on this library, we developed extraction modules for capturing an information snapshot of the CPU specification, the available network interfaces, file storage information, file system information, network information and other system resources. Furthermore, modules for the continuous extraction of volatile information were developed. Examples of such information are, among others, the memory usage, CPU usage, process statistics, process parameters, swap usage, the FQDN, TCP calls, and information that can be extracted by system commands emulated by sigar, as uptime and who.
+This section describes the different techniques we are using to extract environment information. The types of extraction module implementations can generally be divided into three groups: 
+
+(a) implementations by the use of the programming-language provided Java SE-libraries, 
+
+(b) implementations by calling operating system APIs, and 
+
+(c) implementations by integrating external programs or libraries.
+
+The [sigar](https://support.hyperic.com/display/SIGAR/Home) library is useful for capturing a lot of environment information independent from the operating system, for example system specifications and system resource usage. Based on this library, we developed extraction modules for capturing an information snapshot of the CPU specification, the available network interfaces, file storage information, file system information, network information and other system resources. Furthermore, modules for the continuous extraction of volatile information were developed. Examples of such information are, among others, the memory usage, CPU usage, process statistics, process parameters, swap usage, the FQDN, TCP calls, and information that can be extracted by system commands emulated by sigar, as uptime and who.
 Another type of module (daemon modules) monitor the environment for specific events and report them by triggering new extractions or adding new files to the list of monitored files. In particular, two modules were created to support the technique described in the previous paragraph 7.7,by monitoring the resources used by running software. 
 The ‘lsof’ module runs iteratively the lsof command, available and often included in most UNIX variants, listing its open files and sockets. As we are aware, there are other powerful commands that allow monitoring open files and sockets in Unix variants (such as dtruss and fs_usage for OSX, and strace for Linux); we opted for lsof because for a number of reasons:
 lsof is cross platform, so one command would work on Linux, OSX and other Unix; while the other commands are platform specific;
