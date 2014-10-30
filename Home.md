@@ -19,8 +19,6 @@ The overall objectives that we want to accomplish, each of which depends on the 
 The current implementation of the PET tool covers the 1st objective, and starts to address the second. 
 ## PET features
 
-TODO: review feature list
-
 The following list outlines the main features of the PET tool:
 * Extracts information that is usually ignored by current metadata extractors.
 * The extracted environment information from outside the digital object for re-use possibilities.
