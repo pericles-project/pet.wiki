@@ -1,13 +1,19 @@
-# Building the tools
-
 PET is build using Apache MAVEN, that will handle all the necessary dependencies for its execution. 
-
-An alternative option is that of using the Eclipse platform, that has been used for PET development; Eclipse will handle the build process and allow faster development. For instructions see: [Working with Eclipse](https://github.com/pericles-project/pet/wiki/Eclipse-installation)
 
 In order to build PET, first install maven. There are various option, the most general being described here: 
 [How to get maven running](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 
 Once MAVEN is installed:
+
+# Maven build from within Eclipse
+
+If you use the Eclipse IDE, you can execute the build from within it. Eclipse has been used for PET development; it will handle the build process and allow faster development. For instructions see: [Working with Eclipse](https://github.com/pericles-project/pet/wiki/Eclipse-installation)
+
+Rightclick the project name and select "Run As... -> Maven install"
+
+Afterwards you can execute the class "main.ExtractionMain" as Java Application in /src/java/main/ : rightclick the class and select "Run As... -> Java Application"
+
+# Maven build from command line
 
 1. go to the "external_tool/OfficeDDT" folder
 
