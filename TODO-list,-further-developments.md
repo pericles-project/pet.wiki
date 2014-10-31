@@ -11,7 +11,6 @@ TODO: enter these todos into the issue system and add further explanations, so t
 * Further development of the “General Native Command Module” that allows the execution of customized terminal commands as Extraction Module. A support for the extraction of  parameters from the command output would be useful.
 * Some operating system files could be naturally excluded from extraction and monitoring, for example using DF databases, such as the National Software Reference Library (NSRL) Hashsets and Diskprints. This would be helpful for handling of large amounts of files.
 * Currently a “Part” is the data structure that represents an important file to be investigated during the extraction process. This concept could be extended to also support directories as “Parts”. It would allow to include all future files created in a directory to the investigation.
-* The configuration of Extraction Modules could be supported by the CLI. At the moment the user has to modify the JSON configuration file directly to avoid the use of the GUI.
 * At the moment there could be conflicts if two Extraction Modules get the same name. An UUID for Extraction Modules would be useful to avoid this.
 * Think about if there is any good method to show the extracted information at the CLI. The problem is hard to solve, because of the great amount of extracted information.
 * The Extraction Modules could be extended by a variable that indicates their current state. A state could indicate problems as “Further configuration needed”.
