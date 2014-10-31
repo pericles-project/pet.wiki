@@ -4,7 +4,6 @@ In this section we collect a list of issues and feature ideas for further PET de
 TODO: enter these todos into the issue system and add further explanations, so that external developers understand them!
 
 * Address the creation context of Digital Objects by adding newly created Digital Objects based on environment events detected by the Environment Monitoring Daemons. We already tested the concept with the Directory Monitoring Daemon by adding the newly created files of an observed directory after getting a file creation event.
-* An option to trigger the execution of defined Extraction Modules repetitive in a configurable time interval, for example every 5 minutes, instead of only in case of an environment event.
 * Explore the possibility to support extraction using the PREMIS 3 vocabulary and LRM  dependency definitions.
 * Implementation of the investigated weighted graphs and integration into PET. The FreeMind open source tool (MIT license) could be used to visualize the weighted graph.
 * Automated inference of dependencies from the monitored environment events.
