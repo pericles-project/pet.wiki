@@ -7,7 +7,6 @@ TODO: enter these todos into the issue system and add further explanations, so t
 * Explore the possibility to support extraction using the PREMIS 3 vocabulary and LRM  dependency definitions.
 * Implementation of the investigated weighted graphs and integration into PET. The FreeMind open source tool (MIT license) could be used to visualize the weighted graph.
 * Automated inference of dependencies from the monitored environment events.
-* Extraction Module configuration Templates could be developed similar to the Profile Templates to export and ship single configured modules.
 * Further development of the “General Native Command Module” that allows the execution of customized terminal commands as Extraction Module. A support for the extraction of  parameters from the command output would be useful.
 * Currently a “Part” is the data structure that represents an important file to be investigated during the extraction process. This concept could be extended to also support directories as “Parts”. It would allow to include all future files created in a directory to the investigation.
 * At the moment there could be conflicts if two Extraction Modules get the same name. An UUID for Extraction Modules would be useful to avoid this.
