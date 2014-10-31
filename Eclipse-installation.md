@@ -1,9 +1,14 @@
 The project can be imported into Eclipse using the m2eclipse extension:
 
-1 - install the m2eclipse extension in eclipse; and the eclipse egit
+1. Install the m2eclipse extension in eclipse; and the eclipse egit; 
+This can be done with the [Eclipse Marketplace](http://marketplace.eclipse.org/).
 
-2 - import the project from the git repository as a general project 
+2. Import the project from the git repository as a general project
+ 1. File -> Import... -> Git -> Projects from Git -> Clone URI
+ 2. URI: [https://github.com/pericles-project/pet/](https://github.com/pericles-project/pet/)
+ 3. Host: github.com; Repository path: /pericles-project/pet/; 
+ 4. Add your GitHub user name and passwort;
 
-3 - Add the Java facet in the project configuration - Facets by selecting it
+3. Add the Java facet in the project configuration - Facets by selecting it
 
-4 - Convert it to a maven project by right clicking on the project name
+4. Convert it to a maven project by right clicking on the project name
