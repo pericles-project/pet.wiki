@@ -12,7 +12,6 @@ TODO: enter these todos into the issue system and add further explanations, so t
 * Currently a “Part” is the data structure that represents an important file to be investigated during the extraction process. This concept could be extended to also support directories as “Parts”. It would allow to include all future files created in a directory to the investigation.
 * At the moment there could be conflicts if two Extraction Modules get the same name. An UUID for Extraction Modules would be useful to avoid this.
 * Think about if there is any good method to show the extracted information at the CLI. The problem is hard to solve, because of the great amount of extracted information.
-* The Extraction Modules could be extended by a variable that indicates their current state. A state could indicate problems as “Further configuration needed”.
 * Currently all existing Extraction Modules are loaded to the default profile at the first tool start. This is good for presentations, but less good for real usages. Better would be to load no module and to display a text to the user that Extraction Modules should be added to the profile.
 
 ## Develop further Extraction Modules:
