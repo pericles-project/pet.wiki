@@ -1,12 +1,14 @@
 # Ideas for further PET developments
 In this section we collect a list of issues and feature ideas for further PET developments, guided by close discussion with stakeholders. Although it will likely be impossible to implement all  of these in the course of PERICLES, we hope to come back to the list in later project and to inspire the open source community for contributions. 
+
+TODO: enter these todos into the issue system and add further explanations, so that external developers understand them!
+
 * Address the creation context of Digital Objects by adding newly created Digital Objects based on environment events detected by the Environment Monitoring Daemons. We already tested the concept with the Directory Monitoring Daemon by adding the newly created files of an observed directory after getting a file creation event.
 * An option to trigger the execution of defined Extraction Modules repetitive in a configurable time interval, for example every 5 minutes, instead of only in case of an environment event.
 * Explore the possibility to support extraction using the PREMIS 3 vocabulary and LRM  dependency definitions.
 * Implementation of the investigated weighted graphs and integration into PET. The FreeMind open source tool (MIT license) could be used to visualize the weighted graph.
 * Automated inference of dependencies from the monitored environment events.
 * Extraction Module configuration Templates could be developed similar to the Profile Templates to export and ship single configured modules.
-* GUI refactor: Help- and event-tab are Profile independent and should be shown outside the Profile area.
 * Further development of the “General Native Command Module” that allows the execution of customized terminal commands as Extraction Module. A support for the extraction of  parameters from the command output would be useful.
 * The Information Tree is the main GUI display for extraction results. There are two other display methods available, which both allow the filtering of information by the Extraction Module that was used to extract it. It would be useful to enable such filtering also for the Information Tree. The same “Combo Box” for selecting the Extraction Module can be used for all three displays.
 * Some intelligent redundancy management for the extraction results could be implemented.
