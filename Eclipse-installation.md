@@ -11,4 +11,6 @@ This can be done with the [Eclipse Marketplace](http://marketplace.eclipse.org/)
 
 3. Add the Java facet in the project configuration - Facets by selecting it
 
-4. Convert it to a maven project by right clicking on the project name
+4. Convert it to a maven project
+ 1. Right click on project name
+ 2. Configure -> Convert to Maven Project
