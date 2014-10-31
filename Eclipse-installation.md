@@ -1,6 +1,6 @@
 The project can be imported into Eclipse using the m2eclipse extension:
 
-1 - install the m2eclipse extension in eclipse;
+1 - install the m2eclipse extension in eclipse; and the eclipse egit
 
 2 - import the project from the git repository as a general project 
 
