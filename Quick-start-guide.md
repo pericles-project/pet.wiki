@@ -1,6 +1,6 @@
 ## NOTICE
 
-PET is a prototype reserach software, and as such it has limitations in its usability and it has not undergone extensive testing; don't expect production quality release software. It will require some careful configuration, but still it is workign software and can produce useful and novel results.
+PET is prototype research software, and as such it has limitations in its usability and it has not undergone extensive testing; don't expect production quality release software. It will require some careful configuration, but still it is working software and can produce useful and novel results.
 
 ## Requirements
 Java 7 or higher, available at http://www.java.com/download 
