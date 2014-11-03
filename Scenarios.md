@@ -1,5 +1,3 @@
-TODO: Add references to the PERICLES use case partners.
-
 # Significant Environment Information to be extracted in the PERICLES case studies
 This page illustrates the concept of Significant Environment Information with examples from the Digital Art and Space Science domains (the main areas of interest for the PERICLES stakeholders). Practical applications of these examples can be found on the [experimental results](https://github.com/pericles-project/pet/wiki/Examples) page.
 
