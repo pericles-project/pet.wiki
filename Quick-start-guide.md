@@ -34,7 +34,7 @@ use the command: java -jar PET-extractor.jar
 ### Meet the graphical user interface
 At the first tool start PET will open its graphical user interface (GUI). (For executing PET without the GUI use the command line flag “--headless”) The GUI is organized in tabs, as displayed in the screenshot:
 
-![PERICLES Extraction Tool graphical user interface](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot-numbered.png)
+![PERICLES Extraction Tool graphical user interface](https://github.com/pericles-project/pet/blob/master/wiki-images/PET_screenshot_nr2.png)
 
 1. The “Monitored files”-tab lists the files that should be investigated
 2. The “Modules”-tab is for configuring which information should be extracted
