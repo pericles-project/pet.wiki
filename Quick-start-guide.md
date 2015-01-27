@@ -43,8 +43,10 @@ At the first tool start PET will open its graphical user interface (GUI). (For e
 5. Extracted environment information that is file-dependent can also be browsed in the “Monitored files”-tab by selecting the belonging file
 6. Profiles allow the organization of Extraction Modules and files for different scenarios
 7. At the bottom are the buttons to control the extraction modes
+
 ### Add a file
 Open the “Monitored files”-tab and click the “Add Files”-button. A dialogue will let you select the files to be added to the tool. The environment information extraction will be done based on these files, as information will be extracted that is important for these files. However the files won’t be modified by the tool.
+
 ### Select an Extraction Module
 Open the “Modules”-tab. It provides a list of Extraction Modules which define what information to extract. The area to configure a module opens, if it is selected. Click the “Add new modules”-button to add further extraction modules to the tool.
 
