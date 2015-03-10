@@ -27,3 +27,5 @@ Afterwards you can execute the class "main.ExtractionMain" as Java Application i
 
 5. a distribution version of PET will be built and can be found in the target folder 'target': "PET-extractor-1.0-SNAPSHOT.zip"
 
+6. the JAR file that is created in the TARGET folder will not include all the library dependencies for PET; for this reason, in order to run PET, you will need use and extract the ZIP distribution file. 
+
