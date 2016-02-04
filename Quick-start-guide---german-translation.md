@@ -11,7 +11,6 @@ Führe die .jar Datei aus (Windows: Doppelklick, Linux/OS X: java -jar PeriCAT.j
 ## Erste Schritte
 ### Lerne die grafische Benutzeroberfläche kennen
 Beim ersten Start von PET wird sich die grafische Benutzeroberfläche (GUI "Graphical User Interface") öffnen. 
-(Um PET auf der Konsole ohne Benutzeroberfläche zu starten kann die Flag "--headless" verwendet werden)
 
 Die GUI ist in Registerkarten ("Tabs") organisiert, wie in folgendem Bildschirmschnappschuss zu sehen ist:
 
@@ -41,31 +40,33 @@ Sie können die gesammelten Umgebungsinformationen im "Environment information"-
 
 ![PERICLES Extraction Tool extraction results](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot3.png)
 
+# PET verstehen
+Es folgt ein tieferer Blick in die Funktionalitäten von PET.
+
+## Profile und Entwurfsvorlagen
+PET organisiert die Dateien und Module zum Sammeln von Informationen in Profilen, um verschiedene Konfigurationen für verschiedene Szenarien laden zu können. Beim Start des Tools wird ein leeres Profil geladen. Existierende Profile können mit der "Select profile:"-Combobox oben in der Benutzeroberfläche ausgewählt werden.
+
+Der Knopf "New profile (from template)" erlaubt das Erstellen von Profilen basierend auf vorkonfigurierten Entwurfsvorlagen für spezielle Szenarien.
+Es ist auch möglich Profile als Entwurfsvorlagen zu exportieren, um sie anderen PET-Benutzern zu schicken die dann Profile aus diesen Vorlagen erstellen können.
+
+Eine Entwurfsvorlage beinhaltet die vorkonfigurierten Module, aber nicht die Dateien, da diese auf anderen Computern wahrscheinlich nicht vorhanden sind.
+
+Die gespeicherten Entwurfsvorlagen können in folgendem Ordner gefunden werden:  .../PET_data/config/profile_templates/ 
+Es ist auch möglich diese JSON Konfigurationsdateien manuell zu ändern. Alle Vorlagen aus diesem Ordner können vom laufenden Programm aus als Profile geladen werden.
+
+## Zwei verschiedene Modi zum Sammeln von Informationen
+PET bietet zwei Modi zum Sammeln von Informationen an:
+
+1. **Schnappschuss Modus**: In diesem Modus wird jedes Modul zum Sammeln von Informationen einmal gestartet. Die Module zum Beobachten von Umgebungsereignissen werden in diesem Modus nicht ausgeführt. Der Sammelvorgang kann duch Klicken auf den "Snapshot"-Knopf ausgeführt werden.
+
+2. **Kontinuierlicher Sammelmodus**: Dieser Modus kann in einem Sheer-Curation-Szenario verwendet werden. Die Module zum Beobachten der Umgebung werden gestartet und basierend auf den beobachteten Ereignissen werden kontinuierlich Informationen über die Umgebung gesammelt. Der Modus kann gestartet oder gestoppt werden, indem der "Start/Stop monitor"-Knopf unten in der Benutzeroberfläche geklickt wird.
+
+## Datei abhängige Informationen und Datei unabhängige Umgebungsinformationen
+Die Umgebungsinformationen die gesammelt werden können entweder Datei abhängig sein und sich für jede beobachtete Datei ändern, oder sie sind Datei unabhängig und bleiben für alle Dateien gültig.
 
 
-TODO - under construction
+TODO --- under construction...
 
-
-
-
-# Understanding PET
-Now we will have a deeper look into the PET functionality and usage. The graphical user interface is completely optional. If you prefer to use the command line interface, the command “help” will print a list of all existing commands. 
-We recommend to use the GUI at the first tool start for a better understanding.
-## Extraction Profiles and templates
-As mentioned PET organizes Extraction Modules and files in Profiles, to be able to load different configurations for different scenarios. At tool start a “default Profile” is loaded. You can create a new empty profile by clicking the “New profile”-button. The existing profiles can be browsed in the “Select profile:”-combo box at the top of the GUI. The CLI command “profiles” shows a list of all profiles in the CLI. With “profile [PROFILE_UUID]” you can browse all information about a specific profile.
-Clicking the “New profile (from template)”-button at the GUI allows the creation of a preconfigured profile for a specific scenario. It is possible to export own configured profiles to templates, to send them to other PET users for the creation of similar profiles. A profile template contains only the Extraction Module selection and the configuration of the modules, but not the added files, as they are probably not present at other computers.
-The saved templates can be found at the directory: .../PET_data/config/profile_templates/ .
-It is possible to edit the profile configurations manually by changing the JSON configuration files in this directory. All templates located in the directory can be loaded as profiles from within the application. 
-To browse the list of template in the CLI enter the command “templates”. The command “template2profile [TEMPLATE_NAME]” will create a profile from a template.
-## The two different extraction modes
-PET provides two extraction modes
-
-1. **Snapshot extraction**: This mode executes the Extraction Modules once to capture a snapshot of the current environment information. The environment monitoring daemons won’t be started in this mode. It can be invoked by clicking the “Snapshot”-button at the bottom of the GUI, or by typing the command “extract” into the CLI.
-
-2. **Continuous extraction**: This mode can be used in a sheer curation scenario. It starts the environment monitoring daemons and extracts continuously information from the environment based on occurring events. It can be started and stopped by clicking the “Start/Stop monitor”-button at the bottom of the GUI. The CLI command “status” displays if the continuous extraction mode is enabled. It can also be enabled or disabled with the CLI commands “start” and “stop”.
-
-## File dependent information and file independent information
-Environment information to be extracted can either be file dependent, so it is different for each observed file, or file independent, and therewith the same information for all files in the environment. Extracted file independent information can be browsed in the “Environment Information”-tab, whereas file dependent information is accessible at the “Monitored Files”-tab by selecting one of the files.
 ## Extraction modules and environment monitoring daemons
 There are three types of Extraction Modules: Modules that extract file dependent information, modules that extract file independent information, and environment monitoring daemons, which don’t extract any information, but observe the environment for occurring events to trigger the extraction of other modules.
 The available modules can be browsed in the “modules”-tab by clicking the “Add new modules”-button, or by entering the command “modules” into the CLI. Each module provides a detailed description about the information that it extracts and about configuration possibilities.
