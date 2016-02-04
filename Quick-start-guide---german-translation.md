@@ -9,24 +9,29 @@ https://github.com/pericles-project/pet/releases/latest
 Führe die .jar Datei aus (Windows: Doppelklick, Linux/OS X: java -jar PeriCAT.jar).
 
 ## Erste Schritte
+### Lerne die grafische Benutzeroberfläche kennen
+Beim ersten Start von PET wird sich die grafische Benutzeroberfläche (GUI "Graphical User Interface") öffnen. 
+(Um PET auf der Konsole ohne Benutzeroberfläche zu starten kann die Flag "--headless" verwendet werden)
 
-TODO --- under construction
-
-### Meet the graphical user interface
-At the first tool start PET will open its graphical user interface (GUI). (For executing PET without the GUI use the command line flag “--headless”) The GUI is organized in tabs, as displayed in the screenshot:
+Die GUI ist in Registerkarten ("Tabs") organisiert, wie in folgendem Bildschirmschnappschuss zu sehen ist:
 
 ![PERICLES Extraction Tool graphical user interface](https://github.com/pericles-project/pet/blob/master/wiki-images/PET_screenshot_nr2.png)
 
-1. The “Monitored files”-tab lists the files that should be investigated
-2. The “Modules”-tab is for configuring which information should be extracted
-3. The “Environment information”-tab shows extracted environment information
-4. The “Events”-tab lists all environment events that were detected by the tool
-5. Extracted environment information that is file-dependent can also be browsed in the “Monitored files”-tab by selecting the belonging file
-6. Profiles allow the organization of Extraction Modules and files for different scenarios
-7. At the bottom are the buttons to control the extraction modes
+1. Der “Monitored files”-Tab zeigt eine Liste von Dateien die mit PET untersucht werden sollen
+2. In dem “Modules”-Tab können Module zum Sammeln von Informationen hinzugefügt und konfiguriert werden
+3. Der “Environment information”-Tab zeigt die gesammelten Umgebungsinformationen die für alle Dateien der Umgebung gleichermaßen gültig sind
+4. Der “Events”-Tab führt alle aufgezeichneten Umgebungsereignisse auf, die von dem Tool erkannt wurden
+5. Die gesammelten Umgebungsinformationen die zu einer bestimmten Datei gehören (und somit nicht für alle untersuchten Dateien gültig sind) können in dem "Monitored files"-Tab angesehen werden, indem die dazugehörige Datei ausgewählt wird.
+6. Profile erlauben es die Module und die zu untersuchenden Dateien zu ordnen. So können mehrere Szenarien in PET konfiguriert werden.
+7. Unten in der Benutzeroberfläche sind Knöpfe um das Sammeln der Informationen zu steuern
 
-### Add a file
+### Füge eine Datei hinzu
 Open the “Monitored files”-tab and click the “Add Files”-button. A dialogue will let you select the files to be added to the tool. The environment information extraction will be done based on these files, as information will be extracted that is important for these files. However the files won’t be modified by the tool.
+
+
+TODO --- under construction
+
+
 
 ### Select an Extraction Module
 Open the “Modules”-tab. It provides a list of Extraction Modules which define what information to extract. The area to configure a module opens, if it is selected. Click the “Add new modules”-button to add further extraction modules to the tool.
