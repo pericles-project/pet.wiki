@@ -70,19 +70,21 @@ Es gibt drei verschiedene Arten von Modulen in PET: Module die Datei abhängige 
 Die verfügbaren Module können mit einer detailierten Beschreibung im "modules"-Tab durchgesehen werden, in dem auf den "Add new modules"-Knopf geklickt wird.
 
 ## Konfiguration eines Moduls
+Derzeit müssen die Module noch durch eine JSON-Datein konfiguriert werden. Eine kompfortablere Benutzeroberfläche für die Konfiguration der Module ist der Hauptpunkt auf der Wunschliste für eine spätere PET-Version.
+
 Die Module können im "modules"-Tab durch eine JSON-Datei konfiguriert werden. Die Konfiguration muss dabei exakt der JSON-Syntax entsprechen. Durch einen Klick auf "Save and use configuration" wird die Syntax kontrolliert und im Falle von Syntaxfehlern eine Fehlermeldung angezeigt. Der "Reload config file"-Knopf kann dazu verwendet weren um die ursprüngliche Konfiguration wiederherzustellen. 
 
-Folgende Optionen können konfiguriert werden:
+Folgende Informationen beinhaltet die Konfigurationsdatei:
 
 * Die “class” Option beinhaltet den namen der Java-Klasse des assoziierten Modules und sollte nicht geändert werden. Er wird gebraucht um das konfigurierte Modul zu laden.
+* “moduleName” ist der Name des Modultyps. Dieser Wert darf auch nicht geändert werden. Wenn Sie den angezeigten Namen eines Modules ändern wollen, dann ändern Sie stattdessen den Wert von "moduleDisplayName".
+* “moduleVersion”  Dieser Wert zeigt die Versionsnummer des Modules an und sollte nicht geändert werden.
+* Die “enabled” Option zeigt an ob das Modul momentan für das Sammeln von Informationen verwendet wird oder nicht. Um diesen Wert schnell zu ändern kann ebenso der Radioknopf oben rechts in der Benutzeroberfläche verwendet werden. Einige Module deaktivieren sich selber, wenn sie weitere Konfiguration benötigen um richtig laufen zu können.
+*“recordEvents” TODO
+* “supportedSystems” beinhaltet eine Liste von Betriebssystemen, die von dem Modul unterstützt werden. Nicht alle Module funktionieren in jedem Betriebssystem. Manche Module können Betriebssystemspezifisch konfiguriert werden. Dann sollte diese Liste so konfiguriert werden, dass sie alle Systeme beinhaltet in denen das Modul laufen kann. “SYSTEM_INDEPENDENT” ist die voreingestellte Option, die besagt dass ein Modul auf jedem System läuft. Die verfügbaren Optionen sind: "OS_X", "SOLARIS", "BSD", "LINUX", und / oder "WINDOWS".
 
+TODO "Under Construction"...
 
-
-* “moduleName” is the module type name and shouldn’t be changed either. If you want to change the displayed name of the module, you can edit “moduleDisplayName” instead.
-* “moduleVersion” displays the development version of the module and shouldn’t be changed manually. 
-* The “enabled” option shows if a module is currently used for extraction or not. You can also use the radio button at the top-right of the configuration area for fast changing this option. Some modules might disable themselves if they need further configurations before an execution.
-*“recordEvents” TODO: Is it to write occurring events also to a file?
-* “supportedSystems” lists the operating systems on that the module will run. “SYSTEM_INDEPENDENT” is the default option. If you configure a module in a way that it can only be executed on a specific operating system, change this variable to one or more of these: "OS_X", "SOLARIS", "BSD", "LINUX", and / or "WINDOWS".
 * “fileFilter” lets you restrict the file types on that a file-dependent module is executed, or that a daemon module is looking for. It can also be important for some file-independent modules that operate on system files. The five options are described in the following
   * “fileExtensionFilter”: Define a regex to filter the file extensions. Therefore use the java regex syntax
   * “inclusiveMimeType”: Consider only files of a specific mime type. For example “application/pdf”
