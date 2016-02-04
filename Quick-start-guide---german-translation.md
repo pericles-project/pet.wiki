@@ -1,38 +1,17 @@
 Dies ist die gekürzte und übersetzte Fassung der englischen Schnellstartanleitung zu Lehrzwecken für die Nestor School 2016.
 
 ## Installation
-PET ist ein Java Programm und muss daher nicht installiert werden. Es benötigt aber eine Java 7 oder höher, welches hier heruntergeladen werden kann: http://www.java.com/download 
+PET ist ein Java Programm, muss daher nicht installiert werden und läuft auf allen gängigen Betriebssystemen. Es benötigt aber Java 7 (oder höher) welches hier heruntergeladen werden kann: http://www.java.com/download 
 
-
-TODO - under construction -
-
-
-
-Download the latest PET tool release (green button) from:
-
+Lade die neuste Version von PET hier runter und extrahiere das ZIP Archiv:
 https://github.com/pericles-project/pet/releases/latest
 
-and extract the ZIP archive. 
+Führe die .jar Datei aus (Windows: Doppelklick, Linux/OS X: java -jar PeriCAT.jar).
 
-No further installation needed.
+## Erste Schritte
 
-## Execution of the tool
+TODO --- under construction
 
-**Windows**: 
-
-start the PET tool double-clicking on PET-extractor.jar
-
-**Mac**: 
-
-  Using the GUI: start the PET tool by right (or click pressing the ctrl key) on PET-extractor.jar, select Open
-
-  Using commandline: java -jar PET-extractor.jar
-
-**Linux**: 
-
-use the command: java -jar PET-extractor.jar
-
-## First steps
 ### Meet the graphical user interface
 At the first tool start PET will open its graphical user interface (GUI). (For executing PET without the GUI use the command line flag “--headless”) The GUI is organized in tabs, as displayed in the screenshot:
 
