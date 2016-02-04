@@ -26,27 +26,27 @@ Die GUI ist in Registerkarten ("Tabs") organisiert, wie in folgendem Bildschirms
 7. Unten in der Benutzeroberfläche sind Knöpfe um das Sammeln der Informationen zu steuern
 
 ### Füge eine Datei hinzu
-Open the “Monitored files”-tab and click the “Add Files”-button. A dialogue will let you select the files to be added to the tool. The environment information extraction will be done based on these files, as information will be extracted that is important for these files. However the files won’t be modified by the tool.
+Öffnen Sie den "Monitored files"-Tab und fügen Sie mit dem "Add Files"-Knopf eine Datei hinzu, die von PET untersucht werden soll. Es wird sich ein Dialog zum Hinzufügen der Datei öffnen. Beim Sammeln von Umgebungsinformationen werden Informationen gesammelt die für diese Dateien wichtig sind. Die Dateien werden dabei nicht von PET verändert.
 
-
-TODO --- under construction
-
-
-
-### Select an Extraction Module
-Open the “Modules”-tab. It provides a list of Extraction Modules which define what information to extract. The area to configure a module opens, if it is selected. Click the “Add new modules”-button to add further extraction modules to the tool.
+### Selektieren Sie ein Modul zum Sammeln von Informationen
+Öffnen sie den "Modules"-Tab. Dieser verwaltet die Liste von Modulen die definieren welche Informationen gesammelt werden sollen. Klicken Sie den "Add new modules"-Knopf, um Module dieser Liste hinzuzufügen. Eine Oberfläche zum Konfigurieren der Module öffnet sich, wenn dieses in der Liste ausgewählt wird.
 
 ![PERICLES Extraction Tool extraction modules](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot6.png)
 
-### Start a snapshot extraction
+### Starten Sie einen Schnappschusssammelvorgang
+Klicken Sie den "Snapshot"-Knopf unten links in der Benutzeroberfläche. Dies wird einen einzelnen Sammelvorgang starten, bei dem jedes Modul einmal ausgeführt wird.
 
-Click the “Snapshot”-button at the bottom left of the tool. A single extraction run will be started.
-
-### Browse the results
-
-You can browse the extracted environment information, If you open the “Environment information”-tab. The file-dependent information can be found at the “Monitored files”-tab.
+### Betrachten Sie die Ergebnisse
+Sie können die gesammelten Umgebungsinformationen im "Environment information"-Tab betrachten. Die Datei abhängigien Informationen können in dem "Monitored files"-Tab betrachtet werden.
 
 ![PERICLES Extraction Tool extraction results](https://github.com/pericles-project/pet/blob/master/wiki-images/PET-screenshot3.png)
+
+
+
+TODO - under construction
+
+
+
 
 # Understanding PET
 Now we will have a deeper look into the PET functionality and usage. The graphical user interface is completely optional. If you prefer to use the command line interface, the command “help” will print a list of all existing commands. 
