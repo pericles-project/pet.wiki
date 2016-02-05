@@ -95,7 +95,11 @@ Alle weiteren Optionen die in der Konfigurationsdatei auftauchen sind Modulspezi
 ## Die gesammelten Informationen angucken
 Im “Environment information”-Tab können Sie die Datei unabhängigen Informationen finden, die Datei abhängigen Informationen werden hingegen im "Monitored files"-Tab angezeigt, wenn eine Datei ausgewählt wird.
 Zunächst öffnet sich eine Baumdarstellung die die gesammelten Informationen enthält, nach Datum und zugehörigem Modul sortiert.
+
 Mit einem Doppelklick auf eine Information kann diese in einem neuen Fenster im JSON-Format betrachtet werden.
+
 Ein weiterer Anzeigemodus der besonders für die Visualisierung von Informationsänderungen zwischen den verschiedenen Sammelduchgängen gedacht ist kann durch klicken auf den "Visualise information change"-Knopf geöffnet werden. Dafür muss jedoch zunächst das zu untersuchende Modul in der darüberliegenden Combobox ausgewählt werden. In diesem Modus werden alle Resultate der vergangenen Sammeldurchläufe angezeigt. Dabei ist das Datum der Sammlung in der ersten Zeile der Tabelle zu sehen. Die Tabelle kann bildschirmfüllend angezeigt werden und zur weiteren Analyse exportiert werden.
+
 Wenn auf den "Visualise information change"-Knopf geklickt wird ohne dass ein Modul ausgewählt ist, dann wird das Resultat des letzten Sammeldurchlaufes mit dem Vorherigen verglichen wobei die Unterschiede hervorgehoben werden. 
+
 Der "Show information in JSON"-Knopf zeigt die gleichen Informationen wie der vorherig beschriebene Modus, nur dass diese im JSON-Format statt als Tabelle dargestellt werden.
