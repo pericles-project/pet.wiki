@@ -82,22 +82,20 @@ Folgende Informationen beinhaltet die Konfigurationsdatei:
 * Die “enabled” Option zeigt an ob das Modul momentan für das Sammeln von Informationen verwendet wird oder nicht. Um diesen Wert schnell zu ändern kann ebenso der Radioknopf oben rechts in der Benutzeroberfläche verwendet werden. Einige Module deaktivieren sich selber, wenn sie weitere Konfiguration benötigen um richtig laufen zu können.
 *“recordEvents” TODO
 * “supportedSystems” beinhaltet eine Liste von Betriebssystemen, die von dem Modul unterstützt werden. Nicht alle Module funktionieren in jedem Betriebssystem. Manche Module können Betriebssystemspezifisch konfiguriert werden. Dann sollte diese Liste so konfiguriert werden, dass sie alle Systeme beinhaltet in denen das Modul laufen kann. “SYSTEM_INDEPENDENT” ist die voreingestellte Option, die besagt dass ein Modul auf jedem System läuft. Die verfügbaren Optionen sind: "OS_X", "SOLARIS", "BSD", "LINUX", und / oder "WINDOWS".
+* “fileFilter” Dateifilter erlauben es die Module auf bestimmte Dateitypen zu beschränken. Dies ist besonders für dateiabhängige Module sinnvoll, aber auch für Module die umgebungsweit bestimmte Datein untersuchen.
+Es gibt fünf verschiedene Filter.
+  * “fileExtensionFilter”: Dieser Filter erlaubt es eine Regex zu definieren um nach Dateiendungen zu filtern. Hierfür wird die Java Regexsyntax verwendet.
+  * “inclusiveMimeType”: Es sollen nur Dateien eines bestimmten Mimetyps untersucht werden, beispielsweise "application/pdf"
+  * “inclusiveMediaType”: Es sollen nur Datein eines bestimmten Mediatyps untersucht werden, z.B. "text"
+  * “exclusiveMediaType”: Es sollen Dateien aller Mediatypen mit Ausnahme der in diesem Filter aufgelisteten Typen untersucht werden
+  * “exclusiveMimeType”: Es sollen Dateien aller Mimetypen mit Ausnahme der hier aufgelisteten untersucht werden.
+* “eventAddToProfile” TODO ...
 
-TODO "Under Construction"...
-
-* “fileFilter” lets you restrict the file types on that a file-dependent module is executed, or that a daemon module is looking for. It can also be important for some file-independent modules that operate on system files. The five options are described in the following
-  * “fileExtensionFilter”: Define a regex to filter the file extensions. Therefore use the java regex syntax
-  * “inclusiveMimeType”: Consider only files of a specific mime type. For example “application/pdf”
-  * “inclusiveMediaType”: Consider only files of the specific media type. For example “text”
-  * “exclusiveMediaType”: Consider files of all media types, except that ones that are added here.
-  * “exclusiveMimeType”: Consider files of all mime types, except that ones that are added here.
-* “eventAddToProfile” TODO: is this the option to write events to a file?
-
-These are the default options. All further options are customized implementations that can vary depending on the regarded module. The descriptions of the modules should also help with the configuration.
-## Browsing extraction results
-The “Environment information”-tab provides the extracted file-independent information, whereas the extracted file-dependent information can be found at the “Monitored files”-tab by selecting one of the files in the list.
-By default an “information tree” is displayed that shows the extracted information sorted by extraction dates and extraction modules inserted into a tree structure. A double click on a result will open it in JSON format in a new window.
-An display mode intended for the visualisation of changes of environment information can be accessed by clicking the “Visualise information change”-button. Therefore an extraction module has to be selected in the combo box above. This mode will show the results of the selected module for all past extraction runs in a table, whereby the first row shows the corresponding  date of extraction. The table can be opened in fullscreen mode and exported for further analysis. If no extraction module was selected, and the “Visualise information change”-button is clicked, the last extraction result is compared to the previous result with highlighted differences.
-The “Show information in JSON”-button displays the same information as the information change display, but uses the JSON format instead of a table.
-
-It highly depends on the actual use case, which of the displaying modes are the appropriate ones. 
+Alle weiteren Optionen die in der Konfigurationsdatei auftauchen sind Modulspezifisch. Die Modulbeschreibungen enthalten Hilfetexte für die Konfiguration dieser Optionen.
+## Die gesammelten Informationen angucken
+Im “Environment information”-Tab können Sie die Datei unabhängigen Informationen finden, die Datei abhängigen Informationen werden hingegen im "Monitored files"-Tab angezeigt, wenn eine Datei ausgewählt wird.
+Zunächst öffnet sich eine Baumdarstellung die die gesammelten Informationen enthält, nach Datum und zugehörigem Modul sortiert.
+Mit einem Doppelklick auf eine Information kann diese in einem neuen Fenster im JSON-Format betrachtet werden.
+Ein weiterer Anzeigemodus der besonders für die Visualisierung von Informationsänderungen zwischen den verschiedenen Sammelduchgängen gedacht ist kann durch klicken auf den "Visualise information change"-Knopf geöffnet werden. Dafür muss jedoch zunächst das zu untersuchende Modul in der darüberliegenden Combobox ausgewählt werden. In diesem Modus werden alle Resultate der vergangenen Sammeldurchläufe angezeigt. Dabei ist das Datum der Sammlung in der ersten Zeile der Tabelle zu sehen. Die Tabelle kann bildschirmfüllend angezeigt werden und zur weiteren Analyse exportiert werden.
+Wenn auf den "Visualise information change"-Knopf geklickt wird ohne dass ein Modul ausgewählt ist, dann wird das Resultat des letzten Sammeldurchlaufes mit dem Vorherigen verglichen wobei die Unterschiede hervorgehoben werden. 
+Der "Show information in JSON"-Knopf zeigt die gleichen Informationen wie der vorherig beschriebene Modus, nur dass diese im JSON-Format statt als Tabelle dargestellt werden.
